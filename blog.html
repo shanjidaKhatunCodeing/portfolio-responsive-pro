@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive_Protfolio_Project_using_Tailwindcss</title>
+    <link rel="shortcut icon" href="/images/me.jpg" type="image/x-icon" />
+
+    <!-- tailwind css link strat -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- tailwind css link end -->
+
+    <!-- css file link strat -->
+    <link rel="stylesheet" href="/css/index.css" />
+    <!-- css file link end -->
+
+    <!-- google font link strat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font link end -->
+
+    <!-- fontawsome font link strat -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- fontawsome font link end -->
+  </head>
+  <body class="min-h-screen font-[Heebo]">
+    <!-- navbar section strat -->
+    <header class="py-5 bg-[#ffff] sticky top-0 left-0">
+      <nav class="max-w-[60%] mx-auto flex items-center justify-end">
+        <!-- Menu Button (Mobile) -->
+        <button id="menu-btn" class="block md:hidden focus:outline-none">
+          <!-- Hamburger icon -->
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <!-- Menu Links -->
+        <div id="menu" class="hidden md:flex gap-5 text-lg font-medium">
+          <a class="hover:text-[#FF6464]" href="index.html">Home</a>
+          <a class="hover:text-[#FF6464]" href="work.html">Works</a>
+          <a class="hover:text-[#FF6464]" href="blog.html">Blog</a>
+          <a class="hover:text-[#FF6464]" href="dashboards.html">Dashboards</a>
+          <a class="hover:text-[#FF6464]" href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden flex flex-col gap-4 mt-4 text-lg font-medium text-center"
+      >
+        <a class="hover:text-[#FF6464]" href="index.html">Home</a>
+        <a class="hover:text-[#FF6464]" href="work.html">Works</a>
+        <a class="hover:text-[#FF6464]" href="blog.html">Blog</a>
+        <a class="hover:text-[#FF6464]" href="dashboards.html">Dashboards</a>
+        <a class="hover:text-[#FF6464]" href="contact.html">Contact</a>
+      </div>
+    </header>
+    <!-- navbar section end -->
+
+    <!-- blog section strat -->
+    <section class="py-14 bg-white">
+      <div class="max-w-[60%] mx-auto">
+        <!-- blog heading text -->
+        <h2 class="text-4xl md:text-5xl font-bold py-16 text-[#21243D]">
+          Blog
+        </h2>
+
+        <!-- box 1 -->
+        <div class="max-w-full lg:max-w-[80%] border-b-2 mb-10">
+          <h2 class="text-2xl md:text-3xl font-medium text-[#21243D]">
+            UI Interactions of the week
+          </h2>
+
+          <div class="flex items-center gap-4 text-sm text-[#21243D] mt-3 mb-5">
+            <span>12 Feb 2019</span>
+            <span class="text-[#8695A4]">|</span>
+            <span class="text-[#8695A4]">Design, Pattern</span>
+          </div>
+
+          <p class="text-sm text-justify text-[#21243D] pb-3">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+            sint. Velit officia consequat duis enim velit mollit. Exercitation
+            veniam consequat sunt nostrud amet.
+          </p>
+        </div>
+
+        <!-- box 2 -->
+        <div class="max-w-full lg:max-w-[80%] border-b-2 mb-10">
+          <h2 class="text-2xl md:text-3xl font-medium text-[#21243D]">
+            UI Interactions of the week
+          </h2>
+
+          <div class="flex items-center gap-4 text-sm text-[#21243D] mt-3 mb-5">
+            <span>12 Feb 2019</span>
+            <span class="text-[#8695A4]">|</span>
+            <span class="text-[#8695A4]">Design, Pattern</span>
+          </div>
+
+          <p class="text-sm text-justify text-[#21243D] pb-3">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+            sint. Velit officia consequat duis enim velit mollit. Exercitation
+            veniam consequat sunt nostrud amet.
+          </p>
+        </div>
+
+        <!-- box 3 -->
+        <div class="max-w-full lg:max-w-[80%] border-b-2 mb-10">
+          <h2 class="text-2xl md:text-3xl font-medium text-[#21243D]">
+            UI Interactions of the week
+          </h2>
+
+          <div class="flex items-center gap-4 text-sm text-[#21243D] mt-3 mb-5">
+            <span>12 Feb 2019</span>
+            <span class="text-[#8695A4]">|</span>
+            <span class="text-[#8695A4]">Design, Pattern</span>
+          </div>
+
+          <p class="text-sm text-justify text-[#21243D] pb-3">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+            sint. Velit officia consequat duis enim velit mollit. Exercitation
+            veniam consequat sunt nostrud amet.
+          </p>
+        </div>
+
+        <!-- box 4 -->
+        <div class="max-w-full lg:max-w-[80%] border-b-2">
+          <h2 class="text-2xl md:text-3xl font-medium text-[#21243D]">
+            UI Interactions of the week
+          </h2>
+
+          <div class="flex items-center gap-4 text-sm text-[#21243D] mt-3 mb-5">
+            <span>12 Feb 2019</span>
+            <span class="text-[#8695A4]">|</span>
+            <span class="text-[#8695A4]">Design, Pattern</span>
+          </div>
+
+          <p class="text-sm text-justify text-[#21243D] pb-3">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+            sint. Velit officia consequat duis enim velit mollit. Exercitation
+            veniam consequat sunt nostrud amet.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- blog section end -->
+
+    <!-- fotter section strar -->
+    <footer class="py-12 bg-white">
+      <div class="max-w-[60%] mx-auto">
+        <div class="flex justify-center gap-5 text-3xl">
+          <i class="fa-brands fa-square-facebook inline-block"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <p class="text-xs text-[#21243D] text-center pt-3">
+          Copyright ©2020 All rights reserved
+        </p>
+      </div>
+    </footer>
+    <!-- fotter section end -->
+
+    <!-- js file link strat -->
+    <script src="/js/index.js"></script>
+    <!-- js file link end -->
+  </body>
+</html>

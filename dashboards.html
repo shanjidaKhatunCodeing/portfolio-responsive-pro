@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive_Protfolio_Project_using_Tailwindcss</title>
+    <link rel="shortcut icon" href="/images/me.jpg" type="image/x-icon" />
+
+    <!-- tailwind css link strat -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- tailwind css link end -->
+
+    <!-- css file link strat -->
+    <link rel="stylesheet" href="/css/index.css" />
+    <!-- css file link end -->
+
+    <!-- google font link strat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font link end -->
+
+    <!-- fontawsome font link strat -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- fontawsome font link end -->
+  </head>
+  <body class="min-h-screen font-[Heebo]">
+    <!-- navbar section strar -->
+    <header class="py-5 bg-[#ffff] sticky top-0 left-0">
+      <nav class="max-w-[60%] mx-auto flex items-center justify-end">
+        <!-- Menu Button (Mobile) -->
+        <button id="menu-btn" class="block md:hidden focus:outline-none">
+          <!-- Hamburger icon -->
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <!-- Menu Links -->
+        <div id="menu" class="hidden md:flex gap-5 text-lg font-medium">
+          <a class="hover:text-[#FF6464]" href="index.html">Home</a>
+          <a class="hover:text-[#FF6464]" href="work.html">Works</a>
+          <a class="hover:text-[#FF6464]" href="blog.html">Blog</a>
+          <a class="hover:text-[#FF6464]" href="dashboards.html">Dashboards</a>
+          <a class="hover:text-[#FF6464]" href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden flex flex-col gap-4 mt-4 text-lg font-medium text-center"
+      >
+        <a class="hover:text-[#FF6464]" href="index.html">Home</a>
+        <a class="hover:text-[#FF6464]" href="work.html">Works</a>
+        <a class="hover:text-[#FF6464]" href="blog.html">Blog</a>
+        <a class="hover:text-[#FF6464]" href="dashboards.html">Dashboards</a>
+        <a class="hover:text-[#FF6464]" href="contact.html">Contact</a>
+      </div>
+    </header>
+    <!-- navbar section end -->
+
+    <!-- dashboards section strat -->
+    <section class="py-10 md:py-20 bg-white">
+      <div
+        class="w-full sm:max-w-[90%] md:max-w-[80%] lg:max-w-[60%] mx-auto px-4"
+      >
+        <h2 class="text-2xl md:text-4xl font-bold text-[#21243D]">
+          Designing Dashboards with usability in mind
+        </h2>
+
+        <div class="flex gap-2 sm:gap-5 my-5">
+          <span
+            class="px-2 bg-[#FF6464] text-white text-sm sm:text-xl rounded-full"
+          >
+            2020
+          </span>
+          <span class="text-sm sm:text-base"
+            >Dashboard, User Experience Design</span
+          >
+        </div>
+
+        <p class="text-sm md:text-base lg:pr-72 text-justify">
+          Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+          sint. Velit officia consequat duis enim velit mollit. Exercitation
+          veniam consequat sunt nostrud amet.
+        </p>
+
+        <div class="my-10">
+          <picture>
+            <source srcset="./images/dashboards-min.webp" type="images/webp" />
+            <source srcset="./images/dashboards.jpg" type="images/jpg" />
+            <img
+              class="w-full h-auto rounded-lg"
+              src="/images/dashboards.jpg"
+              alt="dashboards banner image"
+              loading="lazy"
+            />
+          </picture>
+        </div>
+
+        <div>
+          <h2 class="text-2xl md:text-3xl font-medium pb-4 text-[#21243D]">
+            Heading 1
+          </h2>
+          <h2 class="text-xl md:text-2xl font-medium pb-4 text-[#21243D]">
+            Heading 2
+          </h2>
+          <p class="text-base md:text-lg lg:pr-72 text-justify">
+            Amet minim mollit non deserunt ullamco est sit aliqua dolor do amet
+            sint. Velit officia consequat duis enim velit mollit. Exercitation
+            veniam consequat sunt nostrud amet.
+          </p>
+        </div>
+
+        <div class="my-7">
+          <picture>
+            <source srcset="./images/dashboards2-min.webp" type="images/webp" />
+            <source srcset="./images/dashboards2.jpg" type="images/jpg" />
+            <img
+              class="w-full h-auto rounded-lg"
+              src="/images/dashboards2.jpg"
+              alt="dashboards image 1"
+              loading="lazy"
+            />
+          </picture>
+        </div>
+
+        <picture>
+          <source srcset="./images/dashboards3-min.webp" type="images/webp" />
+          <source srcset="./images/dashboards3.jpg" type="images/jpg" />
+          <img
+            class="w-full h-auto rounded-lg"
+            src="/images/dashboards3.jpg"
+            alt="dashboards image 2"
+            loading="lazy"
+          />
+        </picture>
+      </div>
+    </section>
+
+    <!-- dashboards section end -->
+
+    <!-- fotter section strar -->
+    <footer class="py-12 bg-white">
+      <div class="max-w-[60%] mx-auto">
+        <div class="flex justify-center gap-5 text-3xl">
+          <i class="fa-brands fa-square-facebook inline-block"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <p class="text-xs text-[#21243D] text-center pt-3">
+          Copyright ©2020 All rights reserved
+        </p>
+      </div>
+    </footer>
+    <!-- fotter section end -->
+
+    <!-- js file link strat -->
+    <script src="/js/index.js"></script>
+    <!-- js file link end -->
+  </body>
+</html>

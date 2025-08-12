@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive_Protfolio_Project_using_Tailwindcss</title>
+    <link rel="shortcut icon" href="/images/me.jpg" type="image/x-icon" />
+
+    <!-- tailwind css link strat -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- tailwind css link end -->
+
+    <!-- css file link strat -->
+    <link rel="stylesheet" href="/css/index.css" />
+    <!-- css file link end -->
+
+    <!-- google font link strat -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Heebo:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    <!-- google font link end -->
+
+    <!-- fontawsome font link strat -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- fontawsome font link end -->
+  </head>
+  <body class="min-h-screen font-[Heebo]">
+    <!-- navbar section strar -->
+    <header class="py-5 bg-[#ffff] sticky top-0 left-0">
+      <nav class="max-w-[60%] mx-auto flex items-center justify-end">
+        <!-- Menu Button (Mobile) -->
+        <button id="menu-btn" class="block md:hidden focus:outline-none">
+          <!-- Hamburger icon -->
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16M4 18h16"
+            ></path>
+          </svg>
+        </button>
+
+        <!-- Menu Links -->
+        <div id="menu" class="hidden md:flex gap-5 text-lg font-medium">
+          <a class="hover:text-[#FF6464]" href="index.html">Home</a>
+          <a class="hover:text-[#FF6464]" href="work.html">Works</a>
+          <a class="hover:text-[#FF6464]" href="blog.html">Blog</a>
+          <a class="hover:text-[#FF6464]" href="dashboards.html">Dashboards</a>
+          <a class="hover:text-[#FF6464]" href="contact.html">Contact</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Menu -->
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden flex flex-col gap-4 mt-4 text-lg font-medium text-center"
+      >
+        <a class="hover:text-[#FF6464]" href="index.html">Home</a>
+        <a class="hover:text-[#FF6464]" href="work.html">Works</a>
+        <a class="hover:text-[#FF6464]" href="blog.html">Blog</a>
+        <a class="hover:text-[#FF6464]" href="dashboards.html">Dashboards</a>
+        <a class="hover:text-[#FF6464]" href="contact.html">Contact</a>
+      </div>
+    </header>
+    <!-- navbar section end -->
+
+    <!-- contact section strat -->
+    <section class="py-12">
+      <div
+        class="w-full sm:max-w-[90%] md:max-w-[70%] lg:max-w-[50%] mx-auto py-7 bg-[#EDF7FA] rounded-xl"
+      >
+        <h2 class="text-2xl md:text-3xl font-bold text-[#21243D] text-center">
+          Contact Us
+        </h2>
+
+        <form class="py-8 px-4 sm:px-6 md:px-8" action="#" method="post">
+          <!-- Name -->
+          <label
+            class="block text-lg md:text-xl font-semibold text-[#21243D] pb-2"
+            for="name"
+            >Name:</label
+          >
+          <input
+            id="name"
+            name="name"
+            class="w-full lg:w-[70%] h-[50px] rounded-xl px-3"
+            type="text"
+            placeholder="Enter your name"
+          />
+
+          <!-- Email -->
+          <label
+            class="block text-lg md:text-xl font-semibold text-[#21243D] pt-5 pb-2"
+            for="email"
+            >Email:</label
+          >
+          <input
+            id="email"
+            name="email"
+            class="w-full lg:w-[70%] h-[50px] rounded-xl px-3"
+            type="email"
+            placeholder="Enter your email"
+          />
+
+          <!-- Phone -->
+          <label
+            class="block text-lg md:text-xl font-semibold text-[#21243D] pt-5 pb-2"
+            for="phone"
+            >Phone no:</label
+          >
+          <input
+            id="phone"
+            name="phone"
+            class="w-full lg:w-[70%] h-[50px] rounded-xl px-3"
+            type="number"
+            placeholder="Enter your phone no"
+          />
+
+          <!-- Message -->
+          <label
+            class="block text-lg md:text-xl font-semibold text-[#21243D] pt-5 pb-2"
+            for="message"
+            >Message:</label
+          >
+          <textarea
+            id="message"
+            name="message"
+            class="w-full lg:w-[70%] h-[200px] rounded-xl px-3 py-2 resize-none"
+            placeholder="Type your message"
+          ></textarea>
+
+          <!-- Submit Button -->
+          <input
+            type="submit"
+            value="Send Message"
+            class="block mt-5 w-full sm:w-auto py-4 px-8 bg-[#FF6464] text-white font-semibold text-lg rounded-xl hover:bg-[#ff6464e7] cursor-pointer"
+          />
+        </form>
+      </div>
+    </section>
+
+    <!-- contact section end -->
+
+    <!-- fotter section strar -->
+    <footer class="py-12 bg-white">
+      <div class="max-w-[60%] mx-auto">
+        <div class="flex justify-center gap-5 text-3xl">
+          <i class="fa-brands fa-square-facebook inline-block"></i>
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-linkedin"></i>
+        </div>
+        <p class="text-xs text-[#21243D] text-center pt-3">
+          Copyright ©2020 All rights reserved
+        </p>
+      </div>
+    </footer>
+    <!-- fotter section end -->
+
+    <!-- js file link strat -->
+    <script src="/js/index.js"></script>
+    <!-- js file link end -->
+  </body>
+</html>
